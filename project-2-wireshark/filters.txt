@@ -1,0 +1,15 @@
+# Wiresharki kuvafiltrid (Display Filters)
+dns
+tcp
+udp
+tls
+http
+icmp
+tcp.flags.syn == 1
+tcp.analysis.retransmission
+dns.flags.rcode != 0
+ip.addr == 192.0.2.10
+
+# Märkus:
+# 192.0.2.0/24 on dokumentatsiooniks reserveeritud näidisvõrk.
+# Asenda aadress enda labori aadressiga, kui see on vajalik.
